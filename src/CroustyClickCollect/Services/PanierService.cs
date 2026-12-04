@@ -31,6 +31,24 @@ public static class PanierService
         //              augmenter sa quantité ; sinon, ajouter la nouvelle ligne à la liste.
         //   Indice   : parcourez le panier avec foreach et comparez ProduitId ET SauceId.
         //              Une méthode s'arrête tout de suite avec « return; ».
+    // Parcourir le panier
+    foreach (LignePanier ligne in panier)
+    {
+        // Vérifier si le produit et la sauce sont identiques
+        if (ligne.ProduitId == nouvelle.ProduitId &&
+            ligne.SauceId == nouvelle.SauceId)
+        {
+            // Augmenter la quantité
+            ligne.Quantite += nouvelle.Quantite;
+
+            // Arrêter la méthode
+            return;
+        }
+    }
+
+    // Si le produit n'existe pas, ajouter une nouvelle ligne
+    panier.Add(nouvelle);
+
     }
 //TODO S3-04
     public static decimal CalculerTotal(List<LignePanier> panier)
