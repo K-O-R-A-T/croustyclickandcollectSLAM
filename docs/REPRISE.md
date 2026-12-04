@@ -31,11 +31,20 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/18
 
 
 
-**Prénom :** Najib
+
+
+
+
+  Prénom : Najib
 
 - Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :
   Sprint 3 : TODO S3-01 (`ProduitRepository.GetParId`), TODO S3-02 (`PanierSession.EnregistrerRestaurant`) et le diagramme de classe du dossier `Models`.
-  
+  https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/21
+  https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/15
+  https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/11
+  https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/10
+  https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/8
+
 
 - Ce que je sais maintenant faire seul :
   Écrire une requête SQL paramétrée avec Dapper (`@id` contre les injections SQL), enregistrer et lire une donnée en session ASP.NET (`ISession`), réaliser un diagramme de classes UML et gérer mes branches / Pull Requests sur GitHub.
@@ -47,6 +56,7 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/18
 
 - Ce qui n'est pas terminé et où ça en est (nom de la branche) :
   Nous avons tout terminé.
+
 
 
 
@@ -67,6 +77,13 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/4
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/3
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/2
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/1
+
+
+
+
+
+**Prénom :** …
+
 
 - Ce que je sais maintenant faire seul : commit ,faire les pull requests, accepter les pull requests .
   
