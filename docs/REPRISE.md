@@ -31,6 +31,22 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/18
 
 
 
+**Prénom :** Najib
+
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :
+  Sprint 3 : TODO S3-01 (`ProduitRepository.GetParId`), TODO S3-02 (`PanierSession.EnregistrerRestaurant`) et le diagramme de classe du dossier `Models`.
+  
+
+- Ce que je sais maintenant faire seul :
+  Écrire une requête SQL paramétrée avec Dapper (`@id` contre les injections SQL), enregistrer et lire une donnée en session ASP.NET (`ISession`), réaliser un diagramme de classes UML et gérer mes branches / Pull Requests sur GitHub.
+  
+
+- Ce que je n'ai pas encore compris :
+  Le fonctionnement complet des tests unitaires automatisés dans `PanierServiceTests.cs` (S3-08) et la protection anti-CSRF sur les formulaires envoyés en POST.
+  
+
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) :
+  Nous avons tout terminé.
 
 
 
