@@ -23,6 +23,7 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 | Harris Benserade | K-O-R-A-T | sprint 1 |
 | Farah Mezdari | farahymezdari | sprint 3 |
 | Najibullah EBRAHIMI | Najib-75 | sprint 2 |
+| Farha ASSOUMANI | farhasmn | sprint 4 |
 
 ---
 
