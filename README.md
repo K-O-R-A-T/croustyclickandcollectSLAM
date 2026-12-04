@@ -247,10 +247,11 @@ Ces bonnes pratiques (bloc 3 du BTS : cybersécurité) sont déjà dans le squel
 
 <img width="2082" height="954" alt="image" src="https://github.com/user-attachments/assets/53d8b5d4-3e37-4c06-84b9-6138a3c77842" />
 
-
 <img width="2080" height="673" alt="image" src="https://github.com/user-attachments/assets/d2adf108-fa29-4fde-ac7e-634b7e13762c" />
 
 
+
+<img width="2196" height="2257" alt="Diagram de Classe Crousty" src="https://github.com/user-attachments/assets/6070c7c0-4407-41d7-afea-e74b5f79eb41" />
 
 
 
