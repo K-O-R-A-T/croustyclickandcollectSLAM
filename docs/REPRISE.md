@@ -60,14 +60,40 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/18
 
 
 
-  
+
+**Prénom :** Harris
+
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : Sprint 3 : 06/07/08
+
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/24
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/20
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/19
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/17
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/16
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/14
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/9
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/5
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/4
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/3
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/2
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/1
+
 
 
 
 
 **Prénom :** …
 
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : …
-- Ce que je sais maintenant faire seul : …
-- Ce que je n'ai pas encore compris : …
-- Ce qui n'est pas terminé et où ça en est (nom de la branche) : …
+
+- Ce que je sais maintenant faire seul : commit ,faire les pull requests, accepter les pull requests .
+  
+- Ce que je n'ai pas encore compris : j'ai tout compris pour instant
+  
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : pour instant on a tout finis
+
+** Prénom :** …
+
+Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : …
+Ce que je sais maintenant faire seul : …
+Ce que je n'ai pas encore compris : …
+Ce qui n'est pas terminé et où ça en est (nom de la branche) : …
