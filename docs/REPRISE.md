@@ -76,13 +76,7 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/5
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/4
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/3
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/2
-https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/1
-
-
-
-
-
-**Prénom :** …
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/1 
 
 
 - Ce que je sais maintenant faire seul : commit ,faire les pull requests, accepter les pull requests .
@@ -91,9 +85,19 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/1
   
 - Ce qui n'est pas terminé et où ça en est (nom de la branche) : pour instant on a tout finis
 
-** Prénom :** …
 
-Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : …
-Ce que je sais maintenant faire seul : …
-Ce que je n'ai pas encore compris : …
-Ce qui n'est pas terminé et où ça en est (nom de la branche) : …
+
+
+
+
+** Prénom :** Farha. A
+
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : Sur le Sprint 3, le TODO S3-03
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/23
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/22
+
+- Ce que je sais maintenant faire seul : faire des commits, des pull requests.
+
+- Ce que je n'ai pas encore compris : je pense avoir compris les choses importantes pour l'instant.
+
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : dans le sprint 3 tout est fini.
