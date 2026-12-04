@@ -14,7 +14,7 @@
 
 **Prénom :** Farah.M
 
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests): Sprint 1 : 04 // Sprint 2 : 02/03/07 // Sprint 3 : 04/05
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests): Sprint 3 : 04/05
 
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/7
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/12
