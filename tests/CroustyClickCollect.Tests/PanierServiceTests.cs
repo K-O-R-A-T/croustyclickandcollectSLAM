@@ -38,20 +38,20 @@ public class PanierServiceTests
     //              de chaque test ci-dessous, puis lancez « dotnet test ».
     //   Indice   : un test rouge vous dit quelle valeur était attendue et laquelle a été obtenue.
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void CalculerTotal_DeuxCroustyEtUnSoda_Donne20Euros50()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 2), Ligne(8, null, 2.50m, 1) };
         Assert.Equal(20.50m, PanierService.CalculerTotal(panier));
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void CalculerTotal_PanierVide_Donne0()
     {
         Assert.Equal(0m, PanierService.CalculerTotal(new List<LignePanier>()));
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void Ajouter_MemeProduitMemeSauce_AugmenteLaQuantite()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 1) };
@@ -60,7 +60,7 @@ public class PanierServiceTests
         Assert.Equal(3, panier[0].Quantite); // … mais avec une quantité de 3
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void Ajouter_MemeProduitAutreSauce_AjouteUneLigne()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 1) };
@@ -68,7 +68,7 @@ public class PanierServiceTests
         Assert.Equal(2, panier.Count);
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void Retirer_PremiereLigne_LaSupprime()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 1), Ligne(8, null, 2.50m, 1) };
@@ -77,7 +77,7 @@ public class PanierServiceTests
         Assert.Equal(8, panier[0].ProduitId);
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void Retirer_PositionInexistante_NeChangeRien()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 1) };
@@ -85,14 +85,14 @@ public class PanierServiceTests
         Assert.Single(panier);
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void PeutAjouter_NeufArticlesPlusUn_Accepte()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 9) };
         Assert.True(PanierService.PeutAjouter(panier, 1));
     }
 
-    [Fact(Skip = "Sprint 3 : à activer (TODO S3-08)")]
+    [Fact]
     public void PeutAjouter_DixArticlesPlusUn_Refuse()
     {
         var panier = new List<LignePanier> { Ligne(1, 1, 9.00m, 10) };
