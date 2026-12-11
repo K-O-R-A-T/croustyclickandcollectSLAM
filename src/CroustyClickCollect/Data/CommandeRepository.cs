@@ -22,28 +22,28 @@ public class CommandeRepository
     {
         using var connexion = _bdd.CreerConnexion();
 
-string sqlCommande = @"
-    INSERT INTO commande (restaurant_id, date_creation, creneau_retrait, etat, code_retrait, prenom_client, telephone_client, total)
-    VALUES (@RestaurantId, @DateCreation, @CreneauRetrait, @Etat, @CodeRetrait, @PrenomClient, @TelephoneClient, @Total);
-    SELECT LAST_INSERT_ID();";
+        string sqlCommande = @"
+            INSERT INTO commande (restaurant_id, date_creation, creneau_retrait, etat, code_retrait, prenom_client, telephone_client, total)
+            VALUES (@RestaurantId, @DateCreation, @CreneauRetrait, @Etat, @CodeRetrait, @PrenomClient, @TelephoneClient, @Total);
+            SELECT LAST_INSERT_ID();";
 
-int commandeId = connexion.ExecuteScalar<int>(sqlCommande, commande);
+        int commandeId = connexion.ExecuteScalar<int>(sqlCommande, commande);
 
-string sqlLigne = @"
-    INSERT INTO ligne_commande (commande_id, produit_id, sauce_id, quantite, prix_unitaire)
-    VALUES (@CommandeId, @ProduitId, @SauceId, @Quantite, @PrixUnitaire);";
+        string sqlLigne = @"
+            INSERT INTO ligne_commande (commande_id, produit_id, sauce_id, quantite, prix_unitaire)
+            VALUES (@CommandeId, @ProduitId, @SauceId, @Quantite, @PrixUnitaire);";
 
-foreach (LignePanier ligne in lignes)
-{
-    connexion.Execute(sqlLigne, new
-    {
-            CommandeId = commandeId,
-            ligne.ProduitId,
-            ligne.SauceId,
-            ligne.Quantite,
-            ligne.PrixUnitaire
-        });
-    }
+        foreach (LignePanier ligne in lignes)
+        {
+            connexion.Execute(sqlLigne, new
+            {
+                CommandeId = commandeId,
+                ligne.ProduitId,
+                ligne.SauceId,
+                ligne.Quantite,
+                ligne.PrixUnitaire
+            });
+        }
 
         return commandeId;
     }
@@ -72,6 +72,27 @@ foreach (LignePanier ligne in lignes)
         return connexion.Query<LigneCommande>(sql, new { commandeId = commandeId }).ToList();
     }
 
+    /// <summary>
+    /// Annule la commande (C8) uniquement si le code est bon et qu'elle est encore à l'état « Reçue ».
+    /// </summary>
+    public bool AnnulerSiRecue(int id, string codeRetrait)
+    {
+        using var connexion = _bdd.CreerConnexion();
+        string sql = @"UPDATE commande
+                       SET etat = @nouvelEtat
+                       WHERE id = @id
+                         AND code_retrait = @codeRetrait
+                         AND etat = @etatRecue";
+        int lignesModifiees = connexion.Execute(sql, new
+        {
+            nouvelEtat = EtatCommande.Annulee,
+            id = id,
+            codeRetrait = codeRetrait,
+            etatRecue = EtatCommande.Recue
+        });
+        return lignesModifiees > 0;
+    }
+
     public List<Commande> GetDuJour(int restaurantId)
     {
         // TODO S5-03 (sprint 5) : lire les commandes du jour d'un restaurant (écran cuisine).
@@ -93,10 +114,8 @@ foreach (LignePanier ligne in lignes)
     /// </summary>
     public string GetEtat(int commandeId, string codeRetrait)
     {
-        // TODO S6-01 (sprint 6) : lire l'état d'une commande, seulement si le code est bon.
-        //   Consigne : renvoyer la colonne « etat » de la commande dont l'id ET le code
-        //              de retrait correspondent ; null sinon.
-        //   Indice   : WHERE avec deux conditions ; QuerySingleOrDefault<string>.
-        return null;
+        using var connexion = _bdd.CreerConnexion();
+        string sql = "SELECT etat FROM commande WHERE id = @commandeId AND code_retrait = @codeRetrait";
+        return connexion.QuerySingleOrDefault<string>(sql, new { commandeId = commandeId, codeRetrait = codeRetrait });
     }
 }
