@@ -38,8 +38,15 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/18
 Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :
 
 *Sprint 1 :* TODO S1-01, TODO S1-05 *(ajouter liens PR)*
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/6
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/8
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/10
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/11
+/
 
 *Sprint 2 :* TODO S2-05, réalisation du MCD et du MLD *(ajouter liens PR)* 
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/15
+/
 
 *Sprint 3 :* TODO S3-01 (`ProduitRepository.GetParId`), TODO S3-02 (`PanierSession.EnregistrerRestaurant`)
 et le diagramme de classes du dossier `Models` ;
@@ -52,11 +59,14 @@ et le diagramme de classes du dossier `Models` ;
 
 *Sprint 4 :* TODO S4-02 (génération du code de retrait), TODO S4-03 (enregistrement de la commande), diagramme des cas d'utilisation client
  et fonctionnalité facultative C8 (annulation de commande) *(ajouter liens PR)*
-
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/29
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/33
+/
  
 * **Ce que je sais maintenant faire seul :** Concevoir un MCD et un MLD, écrire une requête SQL paramétrée avec
   Dapper (`@id` contre les injections SQL), enregistrer et lire une donnée en session ASP.NET (`ISession`),
-  sécuriser un formulaire `POST` avec `@Html.AntiForgeryToken()`, réaliser des diagrammes UML (classes et cas d'utilisation) et gérer mes branches / Pull Requests sur GitHub.
+  sécuriser un formulaire `POST` avec `@Html.AntiForgeryToken()`, réaliser des diagrammes UML (classes et cas d'utilisation)
+  et gérer mes branches / Pull Requests sur GitHub.
 
   
 * **Ce que je n'ai pas encore compris :** L'écriture complète des tests unitaires automatisés dans `PanierServiceTests.cs` (S3-08) et `CommandeTests.cs`.
@@ -64,7 +74,7 @@ et le diagramme de classes du dossier `Models` ;
   
 * **Ce qui n'est pas terminé et où ça en est (nom de la branche) :** Tout est terminé et fusionné sur `main` pour les Sprints 1 à 4.
 
-
+///
 
 
 
