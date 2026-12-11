@@ -20,11 +20,8 @@ public class CommandeService
 
     public static string GenererCodeRetrait()
     {
-        // TODO S4-02 (sprint 4) : fabriquer le code de retrait (RG8).
-        //   Consigne : renvoyer un code de 4 chiffres tiré au hasard, sous forme de texte.
-        //   Indice   : Random.Shared.Next(min, max) donne un nombre au hasard (max exclu).
-        //              Attention : le code « 0042 » doit garder ses zéros devant.
-        return "0000";
+        int nombre = Random.Shared.Next(0, 10000);
+        return nombre.ToString("D4");
     }
 
     /// <summary>
@@ -34,13 +31,15 @@ public class CommandeService
     public Commande Valider(List<LignePanier> panier, int restaurantId, DateTime creneau,
                             string prenom, string telephone)
     {
-        // TODO S4-03 (sprint 4) : recalculer les prix côté serveur (RG5).
-        //   Consigne : pour chaque ligne du panier, relire le produit dans la base et
-        //              remplacer ligne.PrixUnitaire par le prix de la base. Si le produit
-        //              n'existe plus ou n'est plus actif, renvoyer null.
-        //   Indice   : une boucle foreach et _produits.GetParId(...).
-        //   Pourquoi : le prix a pu changer depuis l'ajout au panier ; on ne fait
-        //              confiance qu'à la base (voir README > Bonnes pratiques).
+        foreach (var ligne in panier)
+        {
+            var produit = _produits.GetParId(ligne.ProduitId);
+            if (produit == null || !produit.Actif)
+            {
+                return null;
+            }
+            ligne.PrixUnitaire = produit.Prix;
+        }
 
         var commande = new Commande
         {
