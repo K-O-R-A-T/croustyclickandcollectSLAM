@@ -21,14 +21,14 @@ public class CommandeTests
     //              de chaque test ci-dessous, puis lancez « dotnet test ».
     //   Indice   : si un test échoue, relisez son nom : il dit la situation et le résultat attendu.
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void Creneaux_A12h07_LePremierEst12h30()
     {
         List<DateTime> creneaux = CreneauService.CreneauxDisponibles(Le18Novembre(12, 7), Ouverture, Fermeture);
         Assert.Equal(Le18Novembre(12, 30), creneaux[0]);
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void Creneaux_A12h10_LePremierEst12h30()
     {
         // 12:10 + 20 minutes = 12:30 : le créneau de 12:30 est encore possible.
@@ -36,14 +36,14 @@ public class CommandeTests
         Assert.Equal(Le18Novembre(12, 30), creneaux[0]);
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void Creneaux_A12h07_LeDernierEst22h45()
     {
         List<DateTime> creneaux = CreneauService.CreneauxDisponibles(Le18Novembre(12, 7), Ouverture, Fermeture);
         Assert.Equal(Le18Novembre(22, 45), creneaux[creneaux.Count - 1]);
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void Creneaux_A12h07_IlYEnA42()
     {
         // De 12:30 à 22:45, un créneau tous les quarts d'heure : 42 créneaux.
@@ -51,21 +51,21 @@ public class CommandeTests
         Assert.Equal(42, creneaux.Count);
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void Creneaux_AvantLOuverture_LePremierEstALOuverture()
     {
         List<DateTime> creneaux = CreneauService.CreneauxDisponibles(Le18Novembre(10, 0), Ouverture, Fermeture);
         Assert.Equal(Le18Novembre(11, 30), creneaux[0]);
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void Creneaux_A22h50_AucunCreneau()
     {
         List<DateTime> creneaux = CreneauService.CreneauxDisponibles(Le18Novembre(22, 50), Ouverture, Fermeture);
         Assert.Empty(creneaux);
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void CodeRetrait_ContientToujours4Chiffres()
     {
         // On essaie 1 000 fois, car le code est tiré au hasard.
@@ -77,7 +77,7 @@ public class CommandeTests
         }
     }
 
-    [Fact(Skip = "Sprint 4 : à activer (TODO S4-06)")]
+    [Fact]
     public void CodeRetrait_NEstPasToujoursLeMeme()
     {
         var codes = new HashSet<string>();
