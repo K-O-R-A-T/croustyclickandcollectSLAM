@@ -4,19 +4,36 @@
 
 <h1>Suivi de ma commande n° @ViewBag.Numero</h1>
 
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+@if (TempData["Erreur"] != null)
+{
+    <div class="alert alert-danger">@TempData["Erreur"]</div>
+}
+
 @if (ViewBag.Etat == null)
 {
     <div class="alert alert-warning">
         Commande introuvable : vérifiez le numéro et le code de retrait.
-        (Le suivi fonctionnera quand le TODO S6-01 sera fait.)
     </div>
 }
 else
 {
-    @* Les attributs data-numero et data-code transmettent les informations au JavaScript. *@
     <p class="fs-4">
         État : <strong id="etat" data-numero="@ViewBag.Numero" data-code="@ViewBag.Code">@ViewBag.Etat</strong>
     </p>
+
+    @if (ViewBag.Etat == CroustyClickCollect.Models.EtatCommande.Recue)
+    {
+        <form method="post" action="@Url.Action("Annuler")" class="my-3">
+            <input type="hidden" name="id" value="@ViewBag.Numero" />
+            <input type="hidden" name="code" value="@ViewBag.Code" />
+            <button type="submit" class="btn btn-danger">Annuler ma commande</button>
+        </form>
+    }
+
     <p class="small text-muted">Cette page se met à jour toute seule, toutes les 10 secondes.</p>
 }
 

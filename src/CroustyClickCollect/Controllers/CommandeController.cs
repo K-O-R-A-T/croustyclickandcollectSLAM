@@ -103,8 +103,24 @@ public class CommandeController : Controller
     {
         ViewBag.Numero = id;
         ViewBag.Code = code;
-        ViewBag.Etat = _commandes.GetEtat(id, code);   // null tant que le TODO S6-01 n'est pas fait
+        ViewBag.Etat = _commandes.GetEtat(id, code);
         return View();
+    }
+
+    // Adresse : /Commande/Annuler : annule la commande (C8) si elle est encore « Reçue ».
+    [HttpPost]
+    public IActionResult Annuler(int id, string code)
+    {
+        bool annulee = _commandes.AnnulerSiRecue(id, code);
+        if (annulee)
+        {
+            TempData["Message"] = "Votre commande a bien été annulée.";
+        }
+        else
+        {
+            TempData["Erreur"] = "Impossible d'annuler : la commande est déjà en préparation ou introuvable.";
+        }
+        return RedirectToAction("Suivi", new { id = id, code = code });
     }
 
     // Adresse : /Commande/Etat?id=12&code=0427
