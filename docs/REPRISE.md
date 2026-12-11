@@ -106,15 +106,14 @@ https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/1
 
 
 
+**Prénom :** Farha. A
 
-** Prénom :** Farha. A
-
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : Sur le Sprint 3, le TODO S3-03
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : TODO S3-03 et le TODO S4-06
+https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/32
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/23
 https://github.com/K-O-R-A-T/croustyclickandcollectSLAM/pull/22
 
-- Ce que je sais maintenant faire seul : faire des commits, des pull requests.
+- Ce que je sais maintenant faire seule : faire des commits, des pull requests, créer une branche, tester a l'aide de dotnet dans le terminal, parcourir une liste d'objets avec une boucle foreach pour voir si un article existe déjà.
 
-- Ce que je n'ai pas encore compris : je pense avoir compris les choses importantes pour l'instant.
-
-- Ce qui n'est pas terminé et où ça en est (nom de la branche) : dans le sprint 3 tout est fini.
+- Ce que je n'ai pas encore compris : j'apprends encore à maitriser correctement git et ses fonctions, son utilisation et aussi différencier les méthodes dans un code. 
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : tout est fini dans le sprint 4.
