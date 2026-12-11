@@ -60,6 +60,19 @@ public class CommandeController : Controller
         //              comme dans AfficherFormulaire(), et .Contains(creneau) dit si le
         //              créneau en fait partie. Pour réafficher : return AfficherFormulaire(...);
 
+        if (string.IsNullOrWhiteSpace(prenom) || string.IsNullOrWhiteSpace(telephone))
+        {
+            ViewBag.Erreur = "Veuillez renseigner votre prénom et votre téléphone.";
+            return AfficherFormulaire(panier, restaurant);
+        }
+
+        List<DateTime> creneaux = CreneauService.CreneauxDisponibles(DateTime.Now, restaurant.HeureOuverture, restaurant.HeureFermeture);
+        if (!creneaux.Contains(creneau))
+        {
+            ViewBag.Erreur = "Le créneau choisi n'est pas disponible.";
+            return AfficherFormulaire(panier, restaurant);
+        }
+
         Commande commande = _service.Valider(panier, restaurant.Id, creneau, prenom, telephone);
         if (commande == null)
         {
